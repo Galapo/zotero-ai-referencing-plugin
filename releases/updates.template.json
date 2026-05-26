@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "aireferencing@zotero.plugin": {
+      "updates": [
+        {
+          "version": "0.1.0",
+          "update_link": "https://github.com/Galapo/Zotero-AI-Referencing-Plugin/releases/download/v0.1.0/zotero-ai-referencing-plugin.xpi",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "7.0",
+              "strict_max_version": "*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

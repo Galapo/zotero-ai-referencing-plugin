@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+
+<vbox
+  xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"
+  flex="1"
+>
+  <groupbox>
+    <label value="AI Referencing Plugin" style="font-weight: bold" />
+
+    <separator />
+
+    <checkbox
+      label="Replace Title"
+      preference="extensions.zotero-ai-referencing-plugin.replaceTitle"
+    />
+
+    <checkbox
+      label="Replace Author"
+      preference="extensions.zotero-ai-referencing-plugin.replaceAuthor"
+    />
+
+    <checkbox
+      label="Replace Series Title"
+      preference="extensions.zotero-ai-referencing-plugin.replaceSeriesTitle"
+    />
+
+    <checkbox
+      label="Replace URL"
+      preference="extensions.zotero-ai-referencing-plugin.replaceURL"
+    />
+
+    <checkbox
+      label="Replace Date"
+      preference="extensions.zotero-ai-referencing-plugin.replaceDate"
+    />
+
+    <checkbox
+      label="Replace Item Type"
+      preference="extensions.zotero-ai-referencing-plugin.replaceItemType"
+    />
+
+    <checkbox
+      label="Create Prompt Notes"
+      preference="extensions.zotero-ai-referencing-plugin.createPromptNotes"
+    />
+
+    <checkbox
+      label="Overwrite Prompt Notes"
+      preference="extensions.zotero-ai-referencing-plugin.overwritePromptNotes"
+    />
+
+    <checkbox
+      label="Skip Invalid Snapshots"
+      preference="extensions.zotero-ai-referencing-plugin.skipInvalidSnapshots"
+    />
+
+    <separator />
+
+    <hbox align="center">
+      <label value="Maximum Items To Process:" />
+
+      <textbox
+        preference="extensions.zotero-ai-referencing-plugin.maxItemsToProcess"
+        type="number"
+        size="5"
+      />
+    </hbox>
+  </groupbox>
+</vbox>
